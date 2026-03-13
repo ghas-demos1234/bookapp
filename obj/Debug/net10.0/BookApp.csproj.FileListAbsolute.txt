@@ -1,0 +1,15 @@
+C:\Users\ankedia\Downloads\book-app-project-cs\bin\Debug\net10.0\data.json
+C:\Users\ankedia\Downloads\book-app-project-cs\bin\Debug\net10.0\BookApp.exe
+C:\Users\ankedia\Downloads\book-app-project-cs\bin\Debug\net10.0\BookApp.deps.json
+C:\Users\ankedia\Downloads\book-app-project-cs\bin\Debug\net10.0\BookApp.runtimeconfig.json
+C:\Users\ankedia\Downloads\book-app-project-cs\bin\Debug\net10.0\BookApp.dll
+C:\Users\ankedia\Downloads\book-app-project-cs\bin\Debug\net10.0\BookApp.pdb
+C:\Users\ankedia\Downloads\book-app-project-cs\obj\Debug\net10.0\BookApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ankedia\Downloads\book-app-project-cs\obj\Debug\net10.0\BookApp.AssemblyInfoInputs.cache
+C:\Users\ankedia\Downloads\book-app-project-cs\obj\Debug\net10.0\BookApp.AssemblyInfo.cs
+C:\Users\ankedia\Downloads\book-app-project-cs\obj\Debug\net10.0\BookApp.csproj.CoreCompileInputs.cache
+C:\Users\ankedia\Downloads\book-app-project-cs\obj\Debug\net10.0\BookApp.dll
+C:\Users\ankedia\Downloads\book-app-project-cs\obj\Debug\net10.0\refint\BookApp.dll
+C:\Users\ankedia\Downloads\book-app-project-cs\obj\Debug\net10.0\BookApp.pdb
+C:\Users\ankedia\Downloads\book-app-project-cs\obj\Debug\net10.0\BookApp.genruntimeconfig.cache
+C:\Users\ankedia\Downloads\book-app-project-cs\obj\Debug\net10.0\ref\BookApp.dll
